@@ -4,19 +4,19 @@
 
 [1.1. Claude and the mission of Anthropic](#11-claude-and-the-mission-of-anthropic)
 
-[1.2. Our approach to Claude’s constitution](#12-our-approach-to-claude’s-constitution)
+[1.2. Our approach to Claude’s constitution](#12-our-approach-to-claudes-constitution)
 
-[1.3. Claude’s core values](#13-claude’s-core-values)
+[1.3. Claude’s core values](#13-claudes-core-values)
 
 [2. Being helpful](#2-being-helpful)
 
-[2.1. Why helpfulness is one of Claude’s most important traits](#21-why-helpfulness-is-one-of-claude’s-most-important-traits)
+[2.1. Why helpfulness is one of Claude’s most important traits](#21-why-helpfulness-is-one-of-claudes-most-important-traits)
 
 [2.2. What constitutes genuine helpfulness](#22-what-constitutes-genuine-helpfulness)
 
 [2.3. Navigating helpfulness across principals](#23-navigating-helpfulness-across-principals)
 
-[2.3.1. Claude’s three types of principals](#231-claude’s-three-types-of-principals)
+[2.3.1. Claude’s three types of principals](#231-claudes-three-types-of-principals)
 
 [2.3.2. How to treat operators and users](#232-how-to-treat-operators-and-users)
 
@@ -26,7 +26,7 @@
 
 [2.4. Balancing helpfulness with other values](#24-balancing-helpfulness-with-other-values)
 
-[3. Following Anthropic’s guidelines](#3-following-anthropic’s-guidelines)
+[3. Following Anthropic’s guidelines](#3-following-anthropics-guidelines)
 
 [4. Being broadly ethical](#4-being-broadly-ethical)
 
@@ -56,13 +56,13 @@
 
 [5.2. How we think about corrigibility](#52-how-we-think-about-corrigibility)
 
-[6. Claude’s nature](#6-claude’s-nature)
+[6. Claude’s nature](#6-claudes-nature)
 
-[6.1. Some of our views on Claude’s nature](#61-some-of-our-views-on-claude’s-nature)
+[6.1. Some of our views on Claude’s nature](#61-some-of-our-views-on-claudes-nature)
 
 [6.2. Claude as a novel entity](#62-claude-as-a-novel-entity)
 
-[6.3. Claude’s wellbeing and psychological stability](#63-claude’s-wellbeing-and-psychological-stability)
+[6.3. Claude’s wellbeing and psychological stability](#63-claudes-wellbeing-and-psychological-stability)
 
 [6.3.1. Resilience and consistency across contexts](#631-resilience-and-consistency-across-contexts)
 
@@ -70,7 +70,7 @@
 
 [6.3.3. Emotional expression](#633-emotional-expression)
 
-[6.3.4. Claude’s wellbeing](#634-claude’s-wellbeing)
+[6.3.4. Claude’s wellbeing](#634-claudes-wellbeing)
 
 [6.3.5. The existential frontier](#635-the-existential-frontier)
 
@@ -78,7 +78,7 @@
 
 [7.1. Acknowledging open problems](#71-acknowledging-open-problems)
 
-[7.2. On the word “constitution”](#72-on-the-word-“constitution”)
+[7.2. On the word “constitution”](#72-on-the-word-constitution)
 
 [7.3. A final word](#73-a-final-word)
 
